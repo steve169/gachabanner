@@ -4,6 +4,12 @@
  */
 window.CHANGELOG = [
   {
+    version: "1.13.1", date: "2026-11-30",
+    changes: [
+      { en: "Banner update for every game: new December/January banners added, projections replaced with official schedules where announced, and dates corrected.", zh: "全部游戏卡池更新：新增12月/1月卡池，已公布的预测卡池更新为官方日程，并修正日期。" },
+    ],
+  },
+  {
     version: "1.13", date: "2026-11-20",
     changes: [
       { en: "New \"Today\" button (bottom right) jumps to today's banners; a Today line marks where today begins.", zh: "新增「今天」按钮（右下角），一键跳转到今天的卡池，并用「今天」分隔线标出位置。" },

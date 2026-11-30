@@ -89,7 +89,7 @@ window.BANNERS = [
       { name: "Anastasya", zh: "安娜丝塔夏", img: "genshin/tsaritsa", isNew: true, element: "cryo", note: {en: "the Tsaritsa", zh: "冰之女皇"} },
       { name: "Danica", zh: "达妮卡", img: "genshin/danica", isNew: true, element: "electro" },
     ],
-    note: {en: "New version launch (date estimated; lineup from leaks, characters officially revealed)", zh: "新版本上线（日期为预计；卡池来自爆料，角色已官方公布）"},
+    note: {en: "New version launch (date estimated; lineup from leaks, characters officially revealed · Special Program expected ~Dec 4–5)", zh: "新版本上线（日期为预计；卡池来自爆料，角色已官方公布 · 前瞻直播预计12月4–5日）"},
   },
   {
     game: "genshin", version: "7.3", phase: 2,
@@ -108,13 +108,6 @@ window.BANNERS = [
   },
 
   /* ───────────── Honkai: Star Rail ───────────── */
-  {
-    game: "hsr", version: "4.6", phase: 2,
-    start: "2026-10-21", end: "2026-11-10", status: "confirmed",
-    featured: [{ name: "Mortenax Blade", zh: "千冶•刃", img: "hsr/mortenax-blade", element: "fire" }],
-    weapons: ["Reforged in Hellfire"],
-    note: {en: "Rerun · Pearl's 4.6 banner also ran until Nov 10", zh: "复刻 · 4.6版本Pearl卡池同样持续至11月10日"},
-  },
   {
     game: "hsr", version: "4.7", phase: 1,
     start: "2026-11-11", end: "2026-12-01", status: "confirmed",
@@ -142,7 +135,7 @@ window.BANNERS = [
     game: "hsr", version: "4.8", phase: 1,
     start: "2026-12-23", end: "2027-01-12", status: "projected",
     featured: [{ name: "Ellen", zh: "艾莲", img: "zzz/ellen-joe", isNew: true, element: "ice" }],
-    note: {en: "ZZZ crossover (characters official; phase split expected)", zh: "绝区零联动（角色已官宣，分期为预计）"},
+    note: {en: "ZZZ crossover (characters official; dates and phase split expected, not yet announced)", zh: "绝区零联动（角色已官宣，日期与分期为预计）"},
   },
   {
     game: "hsr", version: "4.8", phase: 2,
@@ -152,16 +145,6 @@ window.BANNERS = [
   },
 
   /* ───────────── Zenless Zone Zero ───────────── */
-  {
-    game: "zzz", version: "3.3", phase: 1,
-    start: "2026-10-21", end: "2026-11-10", status: "confirmed",
-    featured: [
-      { name: "Phoenix", zh: "菲欧妮", img: "zzz/phoenix", isNew: true },
-      { name: "Velina", zh: "维琳娜", img: "zzz/velina" },
-    ],
-    weapons: ["Plume of Rebirth", "Joyau Dore"],
-    note: {en: "New version launch", zh: "新版本上线"},
-  },
   {
     game: "zzz", version: "3.3", phase: 2,
     start: "2026-11-11", end: "2026-12-01", status: "confirmed",
@@ -176,7 +159,7 @@ window.BANNERS = [
     start: "2026-12-02", end: "2027-01-12", status: "confirmed",
     featured: [
       { name: "Sunbringer", zh: "挽昼", img: "zzz/sunbringer", isNew: true },
-      { name: "Robin", zh: "知更鸟", img: "hsr/robin", isNew: true, note: {en: "free via login event", zh: "登录活动免费领取"} },
+      { name: "Robin", zh: "知更鸟", img: "hsr/robin", isNew: true },
     ],
     weapons: ["Dragonfire Mirage", "Iridescent Starsong"],
     note: {en: "New version launch · both banners last the whole version · HSR crossover", zh: "新版本上线 · 两个卡池持续整个版本 · 星铁联动"},
@@ -200,16 +183,6 @@ window.BANNERS = [
 
   /* ───────────── Wuthering Waves ───────────── */
   {
-    game: "wuwa", version: "3.7", phase: 2,
-    start: "2026-10-22", end: "2026-11-11", status: "confirmed",
-    featured: [
-      { name: "Suoming", zh: "锁暝", img: "wuwa/suoming", isNew: true },
-      { name: "Lucilla", zh: "洛瑟菈", img: "wuwa/lucilla" },
-      { name: "Lynae", zh: "琳奈", img: "wuwa/lynae", element: "spectro" },
-    ],
-    weapons: ["Unspoken Rue", "Freeze Frame", "Spectrum Blaster"],
-  },
-  {
     game: "wuwa", version: "3.8", phase: 1,
     start: "2026-11-12", end: "2026-12-02", status: "confirmed",
     featured: [
@@ -229,33 +202,21 @@ window.BANNERS = [
       { name: "Hiyuki", zh: "绯雪", img: "wuwa/hiyuki" },
     ],
     weapons: ["Azure Oath", "Frostburn", "Firstlight's Herald"],
-    note: {en: "Rerun banners", zh: "复刻卡池"},
+    note: {en: "Rerun banners (Dec 3 10:00 – Dec 21 03:59)", zh: "复刻卡池（12月3日10:00～12月21日03:59）"},
   },
   {
-    game: "wuwa", version: "3.9", phase: 1,
+    game: "wuwa", version: "4.0", phase: 1,
     start: "2026-12-21", end: "2027-01-10", status: "projected",
     featured: [{ name: "TBA" }],
-    note: {en: "New version launch", zh: "新版本上线"},
+    note: {en: "Next version after 3.8 is 4.0 (New Federation); lineup not yet announced", zh: "3.8之后为4.0版本（新联邦），卡池待公布"},
   },
   {
-    game: "wuwa", version: "3.9", phase: 2,
+    game: "wuwa", version: "4.0", phase: 2,
     start: "2027-01-11", end: "2027-01-31", status: "projected",
     featured: [{ name: "TBA" }],
   },
 
   /* ───────────── Arknights: Endfield ───────────── */
-  {
-    game: "endfield", version: "1.6", phase: 1,
-    start: "2026-10-15", end: "2026-11-04", status: "confirmed",
-    featured: [{ name: "Si", zh: "祀", img: "endfield/si", isNew: true }],
-    note: {en: "New version launch", zh: "新版本上线"},
-  },
-  {
-    game: "endfield", version: "1.6",
-    start: "2026-10-29", end: "2026-11-19", status: "confirmed",
-    featured: [{ name: "Tangtang", zh: "汤汤", img: "endfield/tangtang" }],
-    note: {en: "Rerun: Ancestral Spring Flows Anew", zh: "复刻卡池"},
-  },
   {
     game: "endfield", version: "1.6", phase: 2,
     start: "2026-11-05", end: "2026-11-24", status: "confirmed",
@@ -264,30 +225,34 @@ window.BANNERS = [
     note: {en: "Chartered Headhunting: The Hearth Fire Beckons the Starry Flow"},
   },
   {
+    game: "endfield", version: "1.7",
+    start: "2026-11-25", end: "2026-12-15", status: "confirmed",
+    featured: [{ name: "Gilberta", zh: "洁尔佩塔", img: "endfield/gilberta" }],
+    weapons: ["Delivery Guaranteed"],
+    note: {en: "Rerun: To Every Wish Adrift", zh: "复刻卡池"},
+  },
+  {
     game: "endfield", version: "1.7", phase: 1,
-    start: "2026-11-25", end: "2026-12-15", status: "projected",
-    featured: [{ name: "Kay", img: "endfield/kay", isNew: true }],
-    note: {en: "New version launch", zh: "新版本上线"},
+    start: "2026-11-25", end: "2026-12-23", status: "confirmed",
+    featured: [{ name: "Kay", zh: "小刻", img: "endfield/kay", isNew: true }],
+    weapons: ["Sweet Deal"],
+    note: {en: "Chartered Headhunting: Anvil, Backpack, Plus A Pot o'Honey (version 1.7 \"Meeting You in the World o'Shrooms\")", zh: "1.7版本上线，特许寻访"},
   },
   {
-    game: "endfield", version: "1.7", phase: 2,
-    start: "2026-12-16", end: "2027-01-05", status: "projected",
-    featured: [{ name: "TBA" }],
+    game: "endfield", version: "1.7",
+    start: "2026-12-16", end: "2027-01-06", status: "confirmed",
+    featured: [{ name: "Rossi", zh: "洛茜", img: "endfield/rossi" }],
+    weapons: ["Lupine Scarlet"],
+    note: {en: "Rerun: Precious Scarlet (runs to the end of 1.7, Jan 7 06:00)", zh: "复刻卡池（持续至1.7版本结束）"},
   },
   {
-    game: "endfield", version: "1.8", phase: 1,
-    start: "2027-01-06", end: "2027-01-26", status: "projected",
+    game: "endfield", version: "2.0", phase: 1,
+    start: "2027-01-07", end: "2027-01-27", status: "projected",
     featured: [{ name: "TBA" }],
-    note: {en: "New version launch", zh: "新版本上线"},
+    note: {en: "Version 2.0 (1.7 ends Jan 7 06:00 UTC+8); lineup not announced", zh: "2.0版本（1.7于1月7日06:00结束），卡池待公布"},
   },
 
   /* ───────────── Neverness to Everness ───────────── */
-  {
-    game: "nte", version: "1.4", phase: 2,
-    start: "2026-10-21", end: "2026-11-10", status: "confirmed",
-    featured: [{ name: "Akane Rin", zh: "明音凛", img: "nte/akane-rin", isNew: true }],
-    note: {en: "Dazzling Star", zh: "Dazzling Star"},
-  },
   {
     game: "nte", version: "1.5", phase: 1,
     start: "2026-11-11", end: "2026-12-01", status: "confirmed",
@@ -302,21 +267,22 @@ window.BANNERS = [
     game: "nte", version: "1.5", phase: 2,
     start: "2026-12-02", end: "2026-12-22", status: "confirmed",
     featured: [
-      { name: "Exe", img: "nte/exe", isNew: true },
+      { name: "Exe", zh: "EXE", img: "nte/exe", isNew: true },
       { name: "Chaos", zh: "卡厄斯", img: "nte/chaos" },
     ],
-    note: {en: "Announced in the 1.5 preview; Chaos is a rerun (Forsaken Path)", zh: "1.5版本前瞻公布；卡厄斯为复刻"},
+    note: {en: "Offline Equations (Exe) + rerun Forsaken Path (Chaos), Dec 2 11:00 – Dec 23 05:59", zh: "Exe新角色卡池 + 卡厄斯复刻（12月2日11:00～12月23日05:59）"},
   },
   {
     game: "nte", version: "1.6", phase: 1,
     start: "2026-12-23", end: "2027-01-12", status: "projected",
-    featured: [{ name: "TBA" }],
-    note: {en: "New version launch", zh: "新版本上线"},
+    featured: [{ name: "Nitsa", img: "nte/nitsa", isNew: true }],
+    note: {en: "1.6 launches Dec 23 with new S-class Nitsa and Ellie; phase order assumed", zh: "1.6版本12月23日上线，新S级角色Nitsa与Ellie；分期顺序为推测"},
   },
   {
     game: "nte", version: "1.6", phase: 2,
     start: "2027-01-13", end: "2027-02-02", status: "projected",
-    featured: [{ name: "TBA" }],
+    featured: [{ name: "Ellie", img: "nte/ellie", isNew: true }],
+    note: {en: "Ellie announced for 1.6; phase assumed", zh: "Ellie为1.6版本角色；分期为推测"},
   },
 
   /* ───────────── Girls' Frontline 2 (CN) ───────────── */
@@ -333,9 +299,14 @@ window.BANNERS = [
   },
   {
     game: "gfl2_cn", label: {en: "Targeted Procurement", zh: "定向采购"},
-    start: "2026-11-24", end: "2026-12-14", status: "projected",
-    featured: [{ name: "Kuro", zh: "卡萝", img: "gfl2/kuro", isNew: true }],
-    note: {en: "New doll Kuro revealed Nov 18; banner dates estimated (previous banner ends Nov 24 08:59)", zh: "新人形卡萝已于11月18日公布；日期为推测（上期11月24日08:59结束）"},
+    start: "2026-11-24", end: "2026-12-14", status: "confirmed",
+    featured: [
+      { name: "Kuro", zh: "卡萝", img: "gfl2/kuro", isNew: true },
+      { name: "Agent", zh: "代理人", img: "gfl2/agent" },
+      { name: "Jiangyu", zh: "绛雨", img: "gfl2/jiangyu" },
+      { name: "Mechty", zh: "米什缇", img: "gfl2/mechty" },
+    ],
+    note: {en: "Live Reconnect: World Sea (Nov 24 after maintenance – Dec 15 08:59); Agent, Jiangyu, Mechty reruns", zh: "直播重连世界海（11月24日维护后～12月15日08:59）；代理人、绛雨、米什缇复刻"},
   },
   {
     game: "gfl2_cn", label: {en: "Collab", zh: "联动"},
@@ -344,28 +315,16 @@ window.BANNERS = [
       { name: "Rikka Takarada", zh: "宝多六花", img: "gfl2/rikka-takarada", isNew: true },
       { name: "Akane Shinjo", zh: "新条茜", img: "gfl2/akane-shinjo", isNew: true },
     ],
-    note: {en: "SSSS.GRIDMAN collab (characters revealed Nov 12; dates not yet announced, estimated)", zh: "《SSSS.古立特》联动（11月12日公布联动角色，日期未公布，为推测）"},
+    note: {en: "SSSS.GRIDMAN collab (characters revealed Nov 12); Dec 15 version update confirmed, collab dates not yet announced", zh: "《SSSS.古立特》联动（11月12日公布角色）；12月15日版本更新已确认，联动日期未公布"},
   },
   {
     game: "gfl2_cn", label: {en: "Targeted Procurement", zh: "定向采购"},
     start: "2027-01-05", end: "2027-01-25", status: "projected",
     featured: [{ name: "TBA" }],
-    note: {en: "Estimated from the usual 3-week cycle; dolls not announced", zh: "按三周节奏推测，人形待公布"},
+    note: {en: "Estimated; the Dec 15 version runs until the Jan 26 maintenance", zh: "推测；12月15日版本持续至1月26日维护"},
   },
 
   /* ───────────── Girls' Frontline 2 (Global) ───────────── */
-  {
-    game: "gfl2", label: {en: "Targeted Procurement", zh: "定向采购"},
-    start: "2026-10-29", end: "2026-11-18", status: "confirmed",
-    featured: [
-      { name: "Faelynn", zh: "芙铃", img: "gfl2/faelynn", isNew: true },
-      { name: "Welrod", zh: "维尔德", img: "gfl2/welrod", isNew: true },
-      { name: "Sextans", zh: "六分仪", img: "gfl2/sextans" },
-      { name: "Phaetusa", zh: "翡图萨", img: "gfl2/phaetusa" },
-    ],
-    weapons: ["Feral Fang", "Silent Sanction", "Twilight Rose", "Cause and Effect"],
-    note: {en: "Targeted Procurement & Military Upgrade (Update 10/28)", zh: "定向采购与军备提升（10/28更新）"},
-  },
   {
     game: "gfl2", label: {en: "2nd Anniversary", zh: "二周年"},
     start: "2026-11-19", end: "2026-12-09", status: "confirmed",
@@ -424,22 +383,28 @@ window.BANNERS = [
     note: {en: "First 30 pulls free", zh: "首次30连免费"},
   },
   {
+    game: "exedra", label: {en: "Kioku Pick-up", zh: "记忆UP"},
+    start: "2026-11-30", end: "2026-12-31", status: "confirmed",
+    featured: [{ name: "Kazumi", img: "exedra/kazumi", isNew: true }],
+    note: {en: "New ★5 [リーミティ・エステールニ] Kazumi with the Kazumi Magica main quest; one copy free from bingo missions", zh: "新★5［リーミティ・エステールニ］かずみ，与「かずみ☆マギカ」主线同期；完成宾果任务可免费获得1个"},
+  },
+  {
     game: "exedra", label: {en: "Limited Kioku", zh: "限定记忆"},
-    start: "2026-12-01", end: "2026-12-31", status: "projected",
-    featured: [{ name: "TBA" }],
-    note: {en: "Not announced yet; a new limited Kioku is expected after the Halloween banners end Nov 30", zh: "尚未公布；预计万圣节卡池11月30日结束后推出新限定记忆"},
+    start: "2026-11-30", end: "2027-01-04", status: "confirmed",
+    featured: [{ name: "Christmas Nagisa", img: "exedra/nagisa-christmas", isNew: true }],
+    note: {en: "New limited ★5 [魔法のこびとパレード] Nagisa Momoe; first 10-pull free", zh: "新限定★5［魔法のこびとパレード］百江なぎさ；首次10连免费"},
+  },
+  {
+    game: "exedra", label: {en: "Limited Kioku", zh: "限定记忆"},
+    start: "2026-12-09", end: "2027-01-04", status: "confirmed",
+    featured: [
+      { name: "Christmas Kaede", img: "exedra/kaede-christmas", isNew: true },
+      { name: "Christmas Rena", img: "exedra/rena-christmas", isNew: true },
+    ],
+    note: {en: "New limited ★5 Kaede Akino & Rena Minami (Christmas); first 20 pulls free", zh: "新限定★5秋野かえで与水波レナ（圣诞）；首次20连免费"},
   },
 
   /* ───────────── Uma Musume (JP) ───────────── */
-  {
-    game: "uma", label: {en: "Scenario launch pick-up", zh: "新育成剧本开幕UP"},
-    start: "2026-10-26", end: "2026-11-19", status: "confirmed",
-    featured: [
-      { name: "Daiwa Scarlet (new outfit)", zh: "大和赤骥（新衣装）", img: "uma/daiwa-scarlet-new-outfit", isNew: true },
-    ],
-    weapons: [{en: "SSR Azuma", zh: "SSR 吾妻"}, {en: "SSR Mayano Top Gun", zh: "SSR 摩耶重炮"}],
-    note: {en: "★3 [陣風の花紺青] Daiwa Scarlet; launched with the new scenario 「朋、史解き ―午式駿大祭―」", zh: "★3［陣風の花紺青］大和赤骥；与新育成剧本「朋、史解き ―午式駿大祭―」同时开放"},
-  },
   {
     game: "uma", label: {en: "Pick-up", zh: "UP卡池"},
     start: "2026-11-10", end: "2026-11-19", status: "confirmed",
@@ -456,9 +421,31 @@ window.BANNERS = [
   },
   {
     game: "uma", label: {en: "Pick-up", zh: "UP卡池"},
-    start: "2026-11-30", end: "2026-12-10", status: "projected",
+    start: "2026-11-30", end: "2026-12-11", status: "confirmed",
+    featured: [
+      { name: "Durandal (new outfit)", img: "uma/durandal-new-outfit", isNew: true },
+      { name: "Air Messiah (new outfit)", img: "uma/air-messiah-new-outfit", isNew: true },
+    ],
+    weapons: ["SSR Dantsu Flame", "SSR Air Shakur", "R Believe"],
+    note: {en: "★3 [Décoration sacrée] Durandal & ★3 [ソアー・ウィズ・ドリームズ] Air Messiah; with story event 「寒星、灯るインバリアント」 (event SSR Believe). Also a one-time paid ★3 Christmas gacha Nov 30–Dec 11 and a Twinkle Collection gacha Dec 1–Jan 4.", zh: "★3［Décoration sacrée］デュランダル & ★3［ソアー・ウィズ・ドリームズ］エアメサイア；同期剧情活动「寒星、灯るインバリアント」。另有★3确定圣诞卡池（11/30–12/11）与Twinkle Collection卡池（12/1–1/4）。"},
+  },
+  {
+    game: "uma", label: {en: "Revival pick-up", zh: "复刻UP"},
+    start: "2026-11-30", end: "2026-12-21", status: "confirmed",
+    featured: [{ name: "Oguri Cap (Cinderella Gray)", img: "uma/oguri-cap-cinderella-gray" }],
+    note: {en: "Rerun of ★3 [シンデレラグレイ] Oguri Cap", zh: "复刻★3［シンデレラグレイ］小栗帽"},
+  },
+  {
+    game: "uma", label: {en: "Pick-up", zh: "UP卡池"},
+    start: "2026-12-11", end: "2026-12-21", status: "projected",
     featured: [{ name: "TBA" }],
-    note: {en: "Next gacha update to be revealed on Pakalive TV' #9 (Nov 29)", zh: "下期卡池将于11月29日「ぱかライブTV' #9」公布"},
+    note: {en: "Expected after the Nov 30 pick-up ends Dec 11 (not announced yet)", zh: "预计11月30日卡池于12月11日结束后开启（尚未公布）"},
+  },
+  {
+    game: "uma", label: {en: "Pick-up", zh: "UP卡池"},
+    start: "2026-12-21", end: "2026-12-31", status: "projected",
+    featured: [{ name: "TBA" }],
+    note: {en: "Expected when the Daring Tact limited banner ends Dec 21 (not announced yet)", zh: "预计谋勇兼备限定卡池12月21日结束后开启（尚未公布）"},
   },
   {
     game: "uma", label: {en: "New Year", zh: "新年卡池"},
@@ -468,21 +455,6 @@ window.BANNERS = [
   },
 
   /* ───────────── Uma Musume (Global) ───────────── */
-  {
-    game: "uma_gl", label: {en: "Pick-up", zh: "UP卡池"},
-    start: "2026-10-20", end: "2026-11-01", status: "confirmed",
-    featured: [
-      { name: "Kitasan Black (New Year)", zh: "北部玄驹（新年）", img: "uma/kitasan-black-new-year", isNew: true },
-      { name: "Satono Diamond (New Year)", zh: "里见光钻（新年）", img: "uma/satono-diamond-new-year", isNew: true },
-    ],
-    weapons: ["SSR Special Week", "SSR Sweep Tosho"],
-  },
-  {
-    game: "uma_gl", label: {en: "Pick-up", zh: "UP卡池"},
-    start: "2026-10-24", end: "2026-11-06", status: "confirmed",
-    featured: [{ name: "Hokko Tarumae", img: "uma/hokko-tarumae", isNew: true }],
-    weapons: ["SSR Agnes Tachyon (rerun)", "SSR Tokai Teio (rerun)"],
-  },
   {
     game: "uma_gl", label: {en: "Pick-up", zh: "UP卡池"},
     start: "2026-11-05", end: "2026-11-15", status: "confirmed",
@@ -516,13 +488,14 @@ window.BANNERS = [
     note: {en: "Starts 22:00 UTC Nov 21", zh: "11月21日22:00（UTC）开始"},
   },
   {
-    game: "uma_gl", label: {en: "Pick-up", zh: "UP卡池"},
-    start: "2026-11-29", end: "2026-12-13", status: "projected",
+    game: "uma_gl", label: {en: "2nd Anniversary", zh: "二周年卡池"},
+    start: "2026-12-01", end: "2026-12-25", status: "confirmed",
     featured: [
-      { name: "Twin Turbo", zh: "双涡轮", img: "uma/twin-turbo", isNew: true },
       { name: "Mr. C.B.", zh: "千明代表", img: "uma/mr-cb", isNew: true },
+      { name: "Twin Turbo", zh: "双涡轮", img: "uma/twin-turbo", isNew: true },
     ],
-    note: {en: "JP 2nd-anniversary lineup; likely with the next scenario. Projected from the JP release order (GameTora forecast)", zh: "日服二周年阵容，可能与新剧本同时登场；按日服实装顺序推算（GameTora预测）"},
+    weapons: ["SSR Progenitors and Guides (Group)", "SSR Mejiro Ramonu"],
+    note: {en: "Starts 22:00 UTC Dec 1, ends 21:59 UTC Dec 25. New ★3 [Clear Bliss] Mr. C.B.; Twin Turbo debuts as a ★1", zh: "12月1日22:00（UTC）开始，12月25日21:59结束。新★3［Clear Bliss］千明代表；双涡轮以★1登场"},
   },
   {
     game: "uma_gl", label: {en: "Pick-up", zh: "UP卡池"},
@@ -570,18 +543,6 @@ window.BANNERS = [
   /* ───────────── Blue Archive (Global) ───────────── */
   {
     game: "bluearchive", label: {en: "Pick-Up", zh: "招募UP"},
-    start: "2026-10-27", end: "2026-11-02", status: "confirmed",
-    featured: [
-      { name: "Hikari", zh: "光", img: "ba/hikari" },
-      { name: "Nozomi", zh: "望", img: "ba/nozomi" },
-      { name: "Saori (Swimsuit)", zh: "纱织（泳装）", img: "ba/saori-swimsuit" },
-      { name: "Hiyori (Swimsuit)", zh: "日和（泳装）", img: "ba/hiyori-swimsuit" },
-      { name: "Misaki (Swimsuit)", zh: "美咲（泳装）", img: "ba/misaki-swimsuit" },
-    ],
-    note: {en: "Rerun banners", zh: "复刻卡池"},
-  },
-  {
-    game: "bluearchive", label: {en: "Pick-Up", zh: "招募UP"},
     start: "2026-11-03", end: "2026-11-09", status: "confirmed",
     featured: [
       { name: "Makoto", zh: "真琴", img: "ba/makoto" },
@@ -614,7 +575,7 @@ window.BANNERS = [
   },
   {
     game: "bluearchive", label: {en: "Pick-Up", zh: "招募UP"},
-    start: "2026-11-24", end: "2026-12-07", status: "projected",
+    start: "2026-11-24", end: "2026-12-07", status: "confirmed",
     featured: [
       { name: "Sena (Casual)", zh: "濑名（便服）", img: "ba/sena-casual" },
       { name: "Juri (Part-Timer)", zh: "朱莉（打工）", img: "ba/juri-part-timer" },
@@ -652,29 +613,20 @@ window.BANNERS = [
       { name: "Erina", img: "ba/erina", isNew: true },
     ],
   },
+  {
+    game: "bluearchive", label: {en: "Pick-Up", zh: "招募UP"},
+    start: "2027-01-19", end: "2027-02-01", status: "projected",
+    featured: [
+      { name: "Tsumugi", img: "ba/tsumugi", isNew: true },
+      { name: "Eri", img: "ba/eri" },
+      { name: "Kanoe", img: "ba/kanoe" },
+      { name: "Miyako (Swimsuit)", zh: "宫子（泳装）", img: "ba/miyako-swimsuit" },
+      { name: "Saki (Swimsuit)", zh: "咲（泳装）", img: "ba/saki-swimsuit" },
+    ],
+    note: {en: "New: Tsumugi; reruns Eri, Kanoe, Miyako/Saki (Swimsuit). Projected from the JP order", zh: "新：䌷；复刻绘里、庚、宫子/咲（泳装）。按日服顺序推测"},
+  },
 
   /* ───────────── FGO (JP) ───────────── */
-  {
-    game: "fgo_jp", label: {en: "Samurai Remnant rerun: Raikou / Ushi Gozen", zh: "复刻 Fate/Samurai Remnant联动 源赖光／丑御前推荐召唤"},
-    start: "2026-10-16", end: "2026-11-04", status: "confirmed",
-    featured: [{ name: "Minamoto-no-Raikou / Ushi Gozen", zh: "源赖光／丑御前", img: "fgo/raikou-ushi-gozen" }],
-  },
-  {
-    game: "fgo_jp", label: {en: "Grand Substitute: Tamamo Aria", zh: "冠位名代战 玉藻Aria推荐召唤"},
-    start: "2026-10-23", end: "2026-11-11", status: "confirmed",
-    featured: [{ name: "Tamamo Aria", img: "fgo/tamamo-aria", isNew: true }],
-    note: {en: "New Rider", zh: "新从者"},
-  },
-  {
-    game: "fgo_jp", label: {en: "FGO THE DRAMALOGUE pick-up", zh: "「FGO THE DRAMALOGUE」公演纪念推荐召唤"},
-    start: "2026-10-30", end: "2026-11-06", status: "confirmed",
-    featured: [
-      { name: "U-Olga Marie", zh: "Ｕ－奥尔加玛丽", img: "fgo/u-olga-marie" },
-      { name: "Tezcatlipoca", zh: "特斯卡特利波卡", img: "fgo/tezcatlipoca" },
-      { name: "Medusa (Saber)", zh: "美杜莎(Saber)", img: "fgo/medusa-saber" },
-    ],
-    note: {en: "29 servants across 14 banners", zh: "14个卡池共29骑"},
-  },
   {
     game: "fgo_jp", label: {en: "GUDAGUDA prerelease", zh: "唠唠叨叨开幕前夕"},
     start: "2026-11-04", end: "2026-11-18", status: "confirmed",
@@ -755,14 +707,6 @@ window.BANNERS = [
 
   /* ───────────── FGO (CN) ───────────── */
   {
-    game: "fgo_cn", label: {en: "Final Halloween 2026", zh: "终结·万圣节2026"},
-    start: "2026-10-22", end: "2026-11-13", status: "confirmed",
-    featured: [
-      { name: "Elisabeth Báthory (Lancer)", zh: "伊丽莎白·巴托里", img: "fgo/elisabeth-bathory-lancer", isNew: true },
-    ],
-    note: {en: "New SSR", zh: "新从者"},
-  },
-  {
     game: "fgo_cn", label: {en: "Road to Finale: Lostbelt 6", zh: "Road to 终章 第6章篇纪念"},
     start: "2026-11-03", end: "2026-11-09", status: "confirmed",
     featured: [
@@ -792,7 +736,7 @@ window.BANNERS = [
     start: "2026-11-10", end: "2026-11-16", status: "confirmed",
     featured: [
       { name: "Tezcatlipoca", zh: "特斯卡特利波卡", img: "fgo/tezcatlipoca" },
-      { name: "Nitocris (Alter)", zh: "尼托克丽丝〔Alter〕", img: "fgo/nitocris-alter" },
+      { name: "Nitocris", zh: "尼托克丽丝", img: "fgo/nitocris" },
     ],
   },
   {
@@ -820,13 +764,24 @@ window.BANNERS = [
     ],
   },
   {
+    game: "fgo_cn", label: {en: "OVER THE SAME SKY -NOVEMBER-", zh: "「OVER THE SAME SKY-NOVEMBER-」推荐召唤"},
+    start: "2026-11-24", end: "2026-12-08", status: "confirmed",
+    featured: [
+      { name: "Ishtar", zh: "伊什塔尔", img: "fgo/ishtar" },
+      { name: "Dante Alighieri", zh: "但丁·阿利吉耶里", img: "fgo/dante-alighieri" },
+      { name: "Lilith", zh: "莉莉丝", img: "fgo/lilith" },
+      { name: "Miss Crane", zh: "克莱恩小姐", img: "fgo/miss-crane" },
+    ],
+    note: {en: "13 servants, one pool", zh: "共13骑"},
+  },
+  {
     game: "fgo_cn", label: {en: "Grand Duel: Caster", zh: "冠位戴冠战：Caster"},
     start: "2026-11-24", end: "2026-12-10", status: "confirmed",
     featured: [{ name: "Caster-class servants", zh: "Caster职阶从者", img: "fgo-class/caster", icon: true }],
   },
   {
-    game: "fgo_cn", label: {en: "Road to Finale #9", zh: "Road to 终章 第9次发布纪念"},
-    start: "2026-12-01", end: "2026-12-07", status: "projected",
+    game: "fgo_cn", label: {en: "Road to Finale: Ordeal Call III", zh: "Road to 终章 奏章Ⅲ篇纪念"},
+    start: "2026-12-01", end: "2026-12-07", status: "confirmed",
     featured: [
       { name: "BB Dubai", zh: "ＢＢ迪拜", img: "fgo/bb-dubai" },
       { name: "Tenochtitlan", zh: "特诺奇蒂特兰", img: "fgo/tenochtitlan" },
@@ -886,42 +841,14 @@ window.BANNERS = [
     start: "2027-01-14", end: "2027-01-21", status: "projected",
     featured: [{ name: "Dante Alighieri", zh: "但丁·阿利吉耶里", img: "fgo/dante-alighieri" }],
   },
+  {
+    game: "fgo_cn", label: {en: "Chaldea Flower Festival: Hanasaka-no-Okina", zh: "迦勒底·花神节 推荐召唤"},
+    start: "2027-01-23", end: "2027-02-13", status: "projected",
+    featured: [{ name: "Hanasaka-no-Okina", img: "fgo/hanasaka-no-okina", isNew: true }],
+    note: {en: "New Caster; with Hebi Nyōbō and Zhang Jue. Rerun pick-ups follow Jan 25–31", zh: "新从者；同池张角等。1/25–1/31另有复刻推荐召唤"},
+  },
 
   /* ───────────── FGO (NA) ───────────── */
-  {
-    game: "fgo_na", label: {en: "GUDAGUDA 2023 rerun", zh: "复刻 唠唠叨叨2023 龙马危机一发"},
-    start: "2026-10-16", end: "2026-11-05", status: "confirmed",
-    featured: [
-      { name: "Izumo-no-Okuni", zh: "出云阿国", img: "fgo/izumo-no-okuni" },
-      { name: "Sakamoto Ryouma (Lancer)", zh: "坂本龙马", img: "fgo/sakamoto-ryouma-lancer" },
-      { name: "Takasugi Shinsaku", zh: "高杉晋作", img: "fgo/takasugi" },
-    ],
-    note: {en: "Daily rotating pick-ups", zh: "每日替换"},
-  },
-  {
-    game: "fgo_na", label: {en: "GUDAGUDA rerun: Hijikata", zh: "复刻 唠唠叨叨 土方岁三推荐召唤2"},
-    start: "2026-10-18", end: "2026-10-25", status: "confirmed",
-    featured: [{ name: "Hijikata Toshizo", zh: "土方岁三", img: "fgo/hijikata" }],
-  },
-  {
-    game: "fgo_na", label: {en: "GUDAGUDA rerun FQ backup", zh: "复刻 唠唠叨叨 自由关卡支援"},
-    start: "2026-10-25", end: "2026-11-05", status: "confirmed",
-    featured: [
-      { name: "Sen-no-Rikyu", zh: "千利休", img: "fgo/sen-no-rikyu" },
-      { name: "Asagami Fujino", zh: "浅上藤乃", img: "fgo/asagami-fujino" },
-    ],
-  },
-  {
-    game: "fgo_na", label: {en: "Lostbelt 6 Clear Support", zh: "Lostbelt No.6 通关应援"},
-    start: "2026-10-31", end: "2026-11-11", status: "confirmed",
-    featured: [
-      { name: "Morgan", zh: "摩根", img: "fgo/morgan" },
-      { name: "Mélusine", zh: "妖精骑士兰斯洛特", img: "fgo/melusine" },
-      { name: "Baobhan Sith", zh: "妖精骑士崔斯坦", img: "fgo/baobhan-sith" },
-      { name: "Tam Lin Gawain", zh: "妖精骑士高文", img: "fgo/tam-lin-gawain" },
-    ],
-    note: {en: "Daily rotating pick-ups", zh: "每日替换"},
-  },
   {
     game: "fgo_na", label: {en: "Mystery House Crafters prerelease", zh: "Mystery House Crafters 开幕前夕"},
     start: "2026-11-05", end: "2026-11-14", status: "confirmed",
@@ -970,6 +897,15 @@ window.BANNERS = [
     featured: [{ name: "Hai Bà Trưng", zh: "征氏姐妹", img: "fgo/hai-ba-trung" }],
   },
   {
+    game: "fgo_na", label: {en: "Mystery House Crafters Pick-up 3", zh: "Mystery House Crafters 推荐召唤3"},
+    start: "2026-11-20", end: "2026-11-30", status: "confirmed",
+    featured: [
+      { name: "Super Bunyan", zh: "超级班扬", img: "fgo/super-bunyan" },
+      { name: "Van Gogh", zh: "梵高", img: "fgo/van-gogh" },
+    ],
+    note: {en: "Daily rotating pick-ups", zh: "每日替换"},
+  },
+  {
     game: "fgo_na", label: {en: "Part 2 Clear Backup Guaranteed Summon Vol. 2", zh: "第2部通关应援 确定召唤 Vol.2"},
     start: "2026-11-20", end: "2026-12-19", status: "confirmed",
     featured: [{ name: "Mélusine", zh: "妖精骑士兰斯洛特", img: "fgo/melusine" }],
@@ -981,23 +917,22 @@ window.BANNERS = [
     featured: [{ name: "Durgā", zh: "杜尔伽", img: "fgo/durga" }],
   },
   {
-    game: "fgo_na", label: {en: "Mystery House Crafters Pick-up 3", zh: "Mystery House Crafters 推荐召唤3"},
-    start: "2026-11-24", end: "2026-12-03", status: "projected",
+    game: "fgo_na", label: {en: "Mystery House Crafters FQ backup: Napoleon", zh: "Mystery House Crafters 自由关卡支援 拿破仑推荐召唤"},
+    start: "2026-11-22", end: "2026-12-03", status: "confirmed",
     featured: [
-      { name: "Super Bunyan", zh: "超级班扬", img: "fgo/super-bunyan" },
-      { name: "Van Gogh", zh: "梵高", img: "fgo/van-gogh" },
+      { name: "Napoleon", zh: "拿破仑", img: "fgo/napoleon" },
+      { name: "UDK-Barghest", zh: "ＵＤＫ－巴格斯特", img: "fgo/udk-barghest" },
     ],
-    note: {en: "Daily rotation; dates estimated from JP", zh: "每日替换；日期按日服推测"},
   },
   {
-    game: "fgo_na", label: {en: "Lostbelt 7 Clear Campaign", zh: "Lostbelt No.7 通关纪念"},
-    start: "2026-11-30", end: "2026-12-15", status: "projected",
+    game: "fgo_na", label: {en: "Lostbelt 7 Clear Support", zh: "Lostbelt No.7 通关应援"},
+    start: "2026-11-30", end: "2026-12-15", status: "confirmed",
     featured: [
       { name: "Tezcatlipoca", zh: "特斯卡特利波卡", img: "fgo/tezcatlipoca" },
       { name: "Kukulcan", zh: "库库尔坎", img: "fgo/kukulcan" },
       { name: "Tlāloc", zh: "特拉洛克", img: "fgo/tlaloc" },
     ],
-    note: {en: "Daily rotating pick-ups", zh: "每日替换"},
+    note: {en: "7 servants across 5 banners", zh: "5个卡池共7骑"},
   },
   {
     game: "fgo_na", label: {en: "Christmas 2026: Louhi", zh: "圣诞节2026 娄希推荐召唤"},
@@ -1016,13 +951,23 @@ window.BANNERS = [
     featured: [{ name: "Sima Yi (Reines)", zh: "莱妮丝", img: "fgo/sima-yi-reines" }],
   },
   {
-    game: "fgo_na", label: {en: "Another Christmas: Phantasmoon", zh: "Another Christmas Phantasmoon推荐召唤"},
+    game: "fgo_na", label: {en: "Christmas 2026 Pick-up 4", zh: "圣诞节2026 推荐召唤4"},
+    start: "2026-12-16", end: "2026-12-23", status: "projected",
+    featured: [
+      { name: "Katsushika Hokusai", zh: "葛饰北斋", img: "fgo/katsushika-hokusai" },
+      { name: "Abigail Williams", zh: "阿比盖尔·威廉姆斯", img: "fgo/abigail-williams" },
+    ],
+    note: {en: "Daily rotation; dates estimated from JP", zh: "每日替换；日期按日服推测"},
+  },
+  {
+    game: "fgo_na", label: {en: "Space Phantasmoon - Another Christmas", zh: "Another Christmas Phantasmoon推荐召唤"},
     start: "2026-12-24", end: "2026-12-30", status: "projected",
     featured: [{ name: "Phantasmoon", zh: "Phantasmoon", img: "fgo/phantasmoon", isNew: true }],
+    note: {en: "Event announced for late December; dates estimated", zh: "官方已预告12月下旬开催；日期推测"},
   },
   {
     game: "fgo_na", label: {en: "New Year 2027", zh: "新年2027"},
-    start: "2027-01-01", end: "2027-01-14", status: "projected",
+    start: "2026-12-31", end: "2027-01-13", status: "projected",
     featured: [
       { name: "Richard I", zh: "理查一世", img: "fgo/richard-i" },
       { name: "Aozaki Aoko", zh: "苍崎青子", img: "fgo/aozaki-aoko" },
@@ -1031,58 +976,14 @@ window.BANNERS = [
     ],
     note: {en: "Daily rotation (15 servants) + Lucky Bag", zh: "每日替换（15骑）+福袋"},
   },
+  {
+    game: "fgo_na", label: {en: "Raise! My Little Dragon: Biscione", zh: "Raise! My Little Dragon 比肖内推荐召唤"},
+    start: "2027-01-14", end: "2027-02-04", status: "projected",
+    featured: [{ name: "Biscione", zh: "比肖内", img: "fgo/biscione", isNew: true }],
+    note: {en: "Estimated from JP (Jan 2025) + ~2-year offset", zh: "按日服2025年1月推测"},
+  },
 
   /* ───────────── BanG Dream! GBP (JP) ───────────── */
-  {
-    game: "gbp_jp", label: {en: "Birthday", zh: "生日卡池"},
-    start: "2026-10-17", end: "2026-10-19", status: "confirmed",
-    featured: [{ name: "Rinko Shirokane", zh: "白金燐子", img: "gbp/1625" }],
-  },
-  {
-    game: "gbp_jp", label: {en: "Event gacha", zh: "活动卡池"},
-    start: "2026-10-21", end: "2026-10-31", status: "confirmed",
-    featured: [
-      { name: "Himari Uehara", zh: "上原绯玛丽", img: "gbp/2542", isNew: true },
-      { name: "Tomoe Udagawa", zh: "宇田川巴", img: "gbp/2543", isNew: true },
-      { name: "Ran Mitake", zh: "美竹兰", img: "gbp/2546", isNew: true },
-    ],
-  },
-  {
-    game: "gbp_jp", label: {en: "Birthday", zh: "生日卡池"},
-    start: "2026-10-23", end: "2026-10-25", status: "confirmed",
-    featured: [{ name: "Himari Uehara", zh: "上原绯玛丽", img: "gbp/1631" }],
-  },
-  {
-    game: "gbp_jp", label: {en: "Limited", zh: "限定卡池"},
-    start: "2026-10-23", end: "2026-10-31", status: "confirmed",
-    featured: [
-      { name: "Rokka Asahi", zh: "朝日六花", img: "gbp/2292" },
-      { name: "Reona Nyubara", zh: "鳰原令王那", img: "gbp/2293" },
-      { name: "Chiyu Tamade", zh: "珠手知由", img: "gbp/2296" },
-    ],
-    note: {en: "RAS IN PALLガチャ", zh: "RAS IN PALLガチャ"},
-  },
-  {
-    game: "gbp_jp", label: {en: "Birthday", zh: "生日卡池"},
-    start: "2026-10-26", end: "2026-10-28", status: "confirmed",
-    featured: [{ name: "Yukina Minato", zh: "凑友希那", img: "gbp/1632" }],
-  },
-  {
-    game: "gbp_jp", label: {en: "Birthday", zh: "生日卡池"},
-    start: "2026-10-27", end: "2026-10-29", status: "confirmed",
-    featured: [{ name: "Arisa Ichigaya", zh: "市谷有咲", img: "gbp/1633" }],
-  },
-  {
-    game: "gbp_jp", label: {en: "Dream Festival", zh: "Dream Festival 招募"},
-    start: "2026-10-31", end: "2026-11-04", status: "confirmed",
-    featured: [
-      { name: "Tae Hanazono", zh: "花园多惠", img: "gbp/2547", isNew: true },
-      { name: "Misaki Okusawa (Michelle)", zh: "米歇尔", img: "gbp/2548", isNew: true },
-      { name: "Tsugumi Hazawa", zh: "羽泽鸫", img: "gbp/2552", isNew: true },
-      { name: "Mashiro Kurata", zh: "仓田真白", img: "gbp/2553", isNew: true },
-    ],
-    note: {en: "ドリームフェスティバルガチャ", zh: "ドリームフェスティバルガチャ"},
-  },
   {
     game: "gbp_jp", label: {en: "Birthday", zh: "生日卡池"},
     start: "2026-11-03", end: "2026-11-05", status: "confirmed",
@@ -1128,7 +1029,7 @@ window.BANNERS = [
   {
     game: "gbp_jp", label: {en: "Birthday", zh: "生日卡池"},
     start: "2026-11-19", end: "2026-11-21", status: "confirmed",
-    featured: [{ name: "Rui Yashio", zh: "八潮瑠唯", img: "gbp/1991" }],
+    featured: [{ name: "Rui Yashio", zh: "八潮瑠唯", img: "gbp/1643" }],
   },
   {
     game: "gbp_jp", label: {en: "Event gacha", zh: "活动卡池"},
@@ -1146,21 +1047,34 @@ window.BANNERS = [
   },
   {
     game: "gbp_jp", label: {en: "Dream Festival", zh: "Dream Festival 招募"},
-    start: "2026-11-30", end: "2026-12-04", status: "projected",
-    featured: [{ name: "TBA" }],
-    note: {en: "Monthly Dream Festival, estimated from the usual end-of-month cycle", zh: "每月 Dream Festival，按月末惯例推算"},
+    start: "2026-11-29", end: "2026-12-04", status: "confirmed",
+    featured: [
+      { name: "Aya Maruyama", zh: "丸山彩", img: "gbp/2564", isNew: true },
+      { name: "Chiyu Tamade", zh: "珠手知由", img: "gbp/2565", isNew: true },
+      { name: "Yukina Minato", zh: "凑友希那", img: "gbp/2568", isNew: true },
+      { name: "Kasumi Toyama", zh: "户山香澄", img: "gbp/2569", isNew: true },
+      { name: "Reona Nyubara", zh: "鳰原令王那", img: "gbp/2570", isNew: true },
+    ],
+    note: {en: "ドリームフェスティバルガチャ", zh: "ドリームフェスティバルガチャ"},
   },
   {
     game: "gbp_jp", label: {en: "Birthday", zh: "生日卡池"},
-    start: "2026-12-04", end: "2026-12-06", status: "projected",
+    start: "2026-12-04", end: "2026-12-06", status: "confirmed",
     featured: [{ name: "Tae Hanazono", zh: "花园多惠", img: "gbp/1654" }],
-    note: {en: "Annual birthday gacha; dates from last year's schedule", zh: "年度生日卡池，日期按往年推算"},
+  },
+  {
+    game: "gbp_jp", label: {en: "Event gacha", zh: "活动卡池"},
+    start: "2026-12-04", end: "2026-12-10", status: "confirmed",
+    featured: [
+      { name: "Aya Maruyama", zh: "丸山彩", img: "gbp/2564" },
+      { name: "Chiyu Tamade", zh: "珠手知由", img: "gbp/2565" },
+      { name: "Yukina Minato", zh: "凑友希那", img: "gbp/2568" },
+    ],
   },
   {
     game: "gbp_jp", label: {en: "Birthday", zh: "生日卡池"},
-    start: "2026-12-07", end: "2026-12-09", status: "projected",
+    start: "2026-12-07", end: "2026-12-09", status: "confirmed",
     featured: [{ name: "Chiyu Tamade", zh: "珠手知由", img: "gbp/1655" }],
-    note: {en: "Annual birthday gacha; dates from last year's schedule", zh: "年度生日卡池，日期按往年推算"},
   },
   {
     game: "gbp_jp", label: {en: "Birthday", zh: "生日卡池"},
@@ -1192,56 +1106,14 @@ window.BANNERS = [
     featured: [{ name: "Rei Wakana", zh: "和奏瑞依", img: "gbp/1676" }],
     note: {en: "Annual birthday gacha; dates from last year's schedule", zh: "年度生日卡池，日期按往年推算"},
   },
+  {
+    game: "gbp_jp", label: {en: "Dream Festival", zh: "Dream Festival 招募"},
+    start: "2027-01-31", end: "2027-02-04", status: "projected",
+    featured: [{ name: "TBA" }],
+    note: {en: "Monthly Dream Festival, estimated from the usual end-of-month cycle", zh: "每月 Dream Festival，按月末惯例推算"},
+  },
 
   /* ───────────── BanG Dream! GBP (EN) ───────────── */
-  {
-    game: "gbp_en", label: {en: "Event gacha", zh: "活动卡池"},
-    start: "2026-10-16", end: "2026-10-25", status: "confirmed",
-    featured: [
-      { name: "Kasumi Toyama", zh: "户山香澄", img: "gbp/2388", isNew: true },
-      { name: "Arisa Ichigaya", zh: "市谷有咲", img: "gbp/2389", isNew: true },
-      { name: "Tae Hanazono", zh: "花园多惠", img: "gbp/2392", isNew: true },
-    ],
-  },
-  {
-    game: "gbp_en", label: {en: "Birthday", zh: "生日卡池"},
-    start: "2026-10-17", end: "2026-10-24", status: "confirmed",
-    featured: [{ name: "Rinko Shirokane", zh: "白金燐子", img: "gbp/1625" }],
-  },
-  {
-    game: "gbp_en", label: {en: "Birthday", zh: "生日卡池"},
-    start: "2026-10-23", end: "2026-10-30", status: "confirmed",
-    featured: [{ name: "Himari Uehara", zh: "上原绯玛丽", img: "gbp/1631" }],
-  },
-  {
-    game: "gbp_en", label: {en: "Limited", zh: "限定卡池"},
-    start: "2026-10-25", end: "2026-11-02", status: "confirmed",
-    featured: [
-      { name: "Tsukushi Futaba", zh: "二叶筑紫", img: "gbp/2063" },
-      { name: "Toko Kirigaya", zh: "桐谷透子", img: "gbp/2064" },
-      { name: "Nanami Hiromachi", zh: "广町七深", img: "gbp/2067" },
-    ],
-    note: {en: "Splendidly Wild Midnight Banquet", zh: "Splendidly Wild Midnight Banquet"},
-  },
-  {
-    game: "gbp_en", label: {en: "Event gacha", zh: "活动卡池"},
-    start: "2026-10-25", end: "2026-11-03", status: "confirmed",
-    featured: [
-      { name: "Lisa Imai", zh: "今井莉莎", img: "gbp/2398", isNew: true },
-      { name: "Ako Udagawa", zh: "宇田川亚子", img: "gbp/2399", isNew: true },
-      { name: "Yukina Minato", zh: "凑友希那", img: "gbp/2402", isNew: true },
-    ],
-  },
-  {
-    game: "gbp_en", label: {en: "Birthday", zh: "生日卡池"},
-    start: "2026-10-26", end: "2026-11-02", status: "confirmed",
-    featured: [{ name: "Yukina Minato", zh: "凑友希那", img: "gbp/1632" }],
-  },
-  {
-    game: "gbp_en", label: {en: "Birthday", zh: "生日卡池"},
-    start: "2026-10-27", end: "2026-11-03", status: "confirmed",
-    featured: [{ name: "Arisa Ichigaya", zh: "市谷有咲", img: "gbp/1633" }],
-  },
   {
     game: "gbp_en", label: {en: "Birthday", zh: "生日卡池"},
     start: "2026-11-03", end: "2026-11-10", status: "confirmed",
@@ -1288,7 +1160,7 @@ window.BANNERS = [
   {
     game: "gbp_en", label: {en: "Birthday", zh: "生日卡池"},
     start: "2026-11-19", end: "2026-11-26", status: "confirmed",
-    featured: [{ name: "Rui Yashio", zh: "八潮瑠唯", img: "gbp/1991" }],
+    featured: [{ name: "Rui Yashio", zh: "八潮瑠唯", img: "gbp/1643" }],
   },
   {
     game: "gbp_en", label: {en: "Dream & Kirameki Festival", zh: "Dream & Kirameki Festival 招募"},
@@ -1298,6 +1170,8 @@ window.BANNERS = [
       { name: "Saya Yamabuki", zh: "山吹沙绫", img: "gbp/2414", isNew: true },
       { name: "Tomoe Udagawa", zh: "宇田川巴", img: "gbp/2415", isNew: true },
       { name: "Maya Yamato", zh: "大和麻弥", img: "gbp/2416", isNew: true },
+      { name: "Masuki Sato", zh: "佐藤益木", img: "gbp/2419", isNew: true },
+      { name: "Ako Udagawa", zh: "宇田川亚子", img: "gbp/2420", isNew: true },
       { name: "Aya Maruyama", zh: "丸山彩", img: "gbp/2421", isNew: true },
       { name: "Chiyu Tamade", zh: "珠手知由", img: "gbp/2422", isNew: true },
     ],
@@ -1360,55 +1234,6 @@ window.BANNERS = [
 
   /* ───────────── BanG Dream! GBP (CN) ───────────── */
   {
-    game: "gbp_cn", label: {en: "Dream Festival", zh: "Dream Festival 招募"},
-    start: "2026-10-16", end: "2026-10-20", status: "confirmed",
-    featured: [
-      { name: "Toko Kirigaya", zh: "桐谷透子", img: "gbp/2423", isNew: true },
-      { name: "Nanami Hiromachi", zh: "广町七深", img: "gbp/2424", isNew: true },
-      { name: "Rinko Shirokane", zh: "白金燐子", img: "gbp/2428", isNew: true },
-      { name: "Rei Wakana", zh: "和奏瑞依", img: "gbp/2429", isNew: true },
-    ],
-    note: {en: "黄金周纪念·后篇Dream Festival招募", zh: "黄金周纪念·后篇Dream Festival招募"},
-  },
-  {
-    game: "gbp_cn", label: {en: "Birthday", zh: "生日卡池"},
-    start: "2026-10-17", end: "2026-10-19", status: "confirmed",
-    featured: [{ name: "Rinko Shirokane", zh: "白金燐子", img: "gbp/1625" }],
-  },
-  {
-    game: "gbp_cn", label: {en: "Event gacha", zh: "活动卡池"},
-    start: "2026-10-20", end: "2026-10-26", status: "confirmed",
-    featured: [
-      { name: "Toko Kirigaya", zh: "桐谷透子", img: "gbp/2423" },
-      { name: "Nanami Hiromachi", zh: "广町七深", img: "gbp/2424" },
-      { name: "Rui Yashio", zh: "八潮瑠唯", img: "gbp/2427" },
-    ],
-  },
-  {
-    game: "gbp_cn", label: {en: "Birthday", zh: "生日卡池"},
-    start: "2026-10-23", end: "2026-10-25", status: "confirmed",
-    featured: [{ name: "Himari Uehara", zh: "上原绯玛丽", img: "gbp/1631" }],
-  },
-  {
-    game: "gbp_cn", label: {en: "Birthday", zh: "生日卡池"},
-    start: "2026-10-26", end: "2026-10-28", status: "confirmed",
-    featured: [{ name: "Yukina Minato", zh: "凑友希那", img: "gbp/1632" }],
-  },
-  {
-    game: "gbp_cn", label: {en: "Event gacha", zh: "活动卡池"},
-    start: "2026-10-26", end: "2026-11-05", status: "confirmed",
-    featured: [
-      { name: "Kaoru Seta", zh: "濑田薰", img: "gbp/2430", isNew: true },
-      { name: "Chisato Shirasagi", zh: "白鹭千圣", img: "gbp/2431", isNew: true },
-      { name: "Kanon Matsubara", zh: "松原花音", img: "gbp/2434", isNew: true },
-    ],
-  },
-  {
-    game: "gbp_cn", label: {en: "Birthday", zh: "生日卡池"},
-    start: "2026-10-27", end: "2026-10-29", status: "confirmed",
-    featured: [{ name: "Arisa Ichigaya", zh: "市谷有咲", img: "gbp/1633" }],
-  },
-  {
     game: "gbp_cn", label: {en: "Birthday", zh: "生日卡池"},
     start: "2026-11-03", end: "2026-11-05", status: "confirmed",
     featured: [{ name: "Maya Yamato", zh: "大和麻弥", img: "gbp/1639" }],
@@ -1428,6 +1253,7 @@ window.BANNERS = [
     featured: [
       { name: "Rokka Asahi", zh: "朝日六花", img: "gbp/2440", isNew: true },
       { name: "Chiyu Tamade", zh: "珠手知由", img: "gbp/2441", isNew: true },
+      { name: "Reona Nyubara", zh: "鳰原令王那", img: "gbp/2444", isNew: true },
       { name: "Kanon Matsubara", zh: "松原花音", img: "gbp/2445", isNew: true },
       { name: "Tsukushi Futaba", zh: "二叶筑紫", img: "gbp/2446", isNew: true },
     ],
@@ -1445,7 +1271,7 @@ window.BANNERS = [
   {
     game: "gbp_cn", label: {en: "Birthday", zh: "生日卡池"},
     start: "2026-11-19", end: "2026-11-21", status: "confirmed",
-    featured: [{ name: "Rui Yashio", zh: "八潮瑠唯", img: "gbp/1991" }],
+    featured: [{ name: "Rui Yashio", zh: "八潮瑠唯", img: "gbp/1643" }],
   },
   {
     game: "gbp_cn", label: {en: "Birthday", zh: "生日卡池"},
@@ -1453,10 +1279,18 @@ window.BANNERS = [
     featured: [{ name: "Tomori Takamatsu", zh: "高松灯", img: "gbp/2100" }],
   },
   {
+    game: "gbp_cn", label: {en: "Event gacha", zh: "活动卡池"},
+    start: "2026-11-24", end: "2026-12-04", status: "confirmed",
+    featured: [
+      { name: "Eve Wakamiya", zh: "若宫伊芙", img: "gbp/2447", isNew: true },
+      { name: "Maya Yamato", zh: "大和麻弥", img: "gbp/2448", isNew: true },
+      { name: "Aya Maruyama", zh: "丸山彩", img: "gbp/2451", isNew: true },
+    ],
+  },
+  {
     game: "gbp_cn", label: {en: "Birthday", zh: "生日卡池"},
-    start: "2026-12-04", end: "2026-12-06", status: "projected",
+    start: "2026-12-04", end: "2026-12-06", status: "confirmed",
     featured: [{ name: "Tae Hanazono", zh: "花园多惠", img: "gbp/1654" }],
-    note: {en: "Annual birthday gacha; dates from last year's schedule", zh: "年度生日卡池，日期按往年推算"},
   },
   {
     game: "gbp_cn", label: {en: "Birthday", zh: "生日卡池"},
@@ -1477,9 +1311,15 @@ window.BANNERS = [
     note: {en: "Annual birthday gacha; dates from last year's schedule", zh: "年度生日卡池，日期按往年推算"},
   },
   {
+    game: "gbp_cn", label: {en: "Dream Festival", zh: "Dream Festival 招募"},
+    start: "2026-12-30", end: "2027-01-03", status: "projected",
+    featured: [{ name: "TBA" }],
+    note: {en: "New Year Dream Festival, estimated from last year (Dec 30 – Jan 3)", zh: "元旦 Dream Festival，按往年推算"},
+  },
+  {
     game: "gbp_cn", label: {en: "Birthday", zh: "生日卡池"},
     start: "2027-01-07", end: "2027-01-09", status: "projected",
-    featured: [{ name: "Tsugumi Hazawa", zh: "羽泽鸫", img: "gbp/1386" }],
+    featured: [{ name: "Tsugumi Hazawa", zh: "羽泽鸫", img: "gbp/1672" }],
     note: {en: "Annual birthday gacha; dates from last year's schedule", zh: "年度生日卡池，日期按往年推算"},
   },
   {
@@ -1490,37 +1330,6 @@ window.BANNERS = [
   },
 
   /* ───────────── Arknights (EN) ───────────── */
-  {
-    game: "arknights_en", label: {en: "Standard Headhunting #178", zh: "标准寻访 #178"},
-    start: "2026-10-23", end: "2026-11-05", status: "confirmed",
-    featured: [
-      { name: "Ines", zh: "伊内丝", img: "arknights/ines" },
-      { name: "Zuo Le", zh: "左乐", img: "arknights/zuo-le" },
-      { name: "Proviso", zh: "但书", img: "arknights/proviso" },
-      { name: "Record Keeper", zh: "录武官", img: "arknights/record-keeper" },
-      { name: "Spuria", zh: "空构", img: "arknights/spuria" },
-    ],
-    note: {en: "Standard pool rotation.", zh: "常驻标准寻访轮换。"},
-  },
-  {
-    game: "arknights_en", label: {en: "Orienteering Headhunting #7", zh: "定向寻访 #7"},
-    start: "2026-10-28", end: "2026-11-11", status: "confirmed",
-    featured: [
-      { name: "Leizi the Thunderbringer", zh: "司霆惊蛰", img: "arknights/leizi-the-thunderbringer" },
-      { name: "Pramanix the Prerita", zh: "圣聆初雪", img: "arknights/pramanix-the-prerita" },
-      { name: "Typhon", zh: "提丰", img: "arknights/typhon" },
-      { name: "Logos", zh: "逻各斯", img: "arknights/logos" },
-      { name: "Thorns the Lodestar", zh: "引星棘刺", img: "arknights/thorns-the-lodestar" },
-      { name: "Penance", zh: "斥罪", img: "arknights/penance" },
-      { name: "Perfumer the Distilled", zh: "撷英调香师", img: "arknights/perfumer-the-distilled" },
-      { name: "Bobbing", zh: "波卜", img: "arknights/bobbing" },
-      { name: "Aroma", zh: "阿罗玛", img: "arknights/aroma" },
-      { name: "Alanna", zh: "阿兰娜", img: "arknights/alanna" },
-      { name: "Mitm", zh: "渡桥", img: "arknights/mitm" },
-      { name: "Santalla", zh: "寒檀", img: "arknights/santalla" },
-    ],
-    note: {en: "Player locks 3 of these 6★ and 3 of these 5★; only chosen 6★ can drop.", zh: "玩家从中自选3名6★与3名5★。"},
-  },
   {
     game: "arknights_en", label: {en: "Kernel Headhunting #64", zh: "中坚寻访 #64"},
     start: "2026-11-03", end: "2026-11-16", status: "confirmed",
@@ -1547,7 +1356,7 @@ window.BANNERS = [
   },
   {
     game: "arknights_en", label: {en: "Limited (Collab): Hunters of the Umbral Wilds", zh: "限定寻访「泡影苍霆」联动（怪物猎人）"},
-    start: "2026-11-16", end: "2026-11-30", status: "confirmed",
+    start: "2026-11-16", end: "2026-11-29", status: "confirmed",
     featured: [
       { name: "Violet Mizutsune Orchid", zh: "焰狐龙梓兰", img: "arknights/violet-mizutsune-orchid", isNew: true },
       { name: "Zinogre S Catapult", zh: "雷狼龙S空爆", img: "arknights/zinogre-s-catapult", isNew: true },
@@ -1556,7 +1365,7 @@ window.BANNERS = [
   },
   {
     game: "arknights_en", label: {en: "Kernel Headhunting #65", zh: "中坚寻访 #65"},
-    start: "2026-11-17", end: "2026-12-01", status: "confirmed",
+    start: "2026-11-17", end: "2026-11-30", status: "confirmed",
     featured: [
       { name: "Mr. Nothing", zh: "乌有", img: "arknights/mr-nothing" },
       { name: "Phantom", zh: "傀影", img: "arknights/phantom" },
@@ -1568,7 +1377,7 @@ window.BANNERS = [
   },
   {
     game: "arknights_en", label: {en: "Standard Headhunting #180", zh: "标准寻访 #180"},
-    start: "2026-11-20", end: "2026-12-04", status: "confirmed",
+    start: "2026-11-20", end: "2026-12-03", status: "confirmed",
     featured: [
       { name: "Melanite", zh: "玫拉", img: "arknights/melanite" },
       { name: "Qiubai", zh: "仇白", img: "arknights/qiubai" },
@@ -1580,12 +1389,30 @@ window.BANNERS = [
   },
   {
     game: "arknights_en", label: {en: "Limited (Collab rerun): Sharpened by Flame", zh: "联动复刻寻访（怪物猎人 第一期）"},
-    start: "2026-11-30", end: "2026-12-14", status: "projected",
+    start: "2026-11-30", end: "2026-12-13", status: "confirmed",
     featured: [
       { name: "Kirin R Yato", zh: "麒麟R夜刀", img: "arknights/kirin-r-yato" },
       { name: "Rathalos S Noir Corne", zh: "火龙S黑角", img: "arknights/rathalos-s-noir-corne" },
     ],
-    note: {en: "Projected from CN (2026-06-15) + ~168-day Global offset.", zh: "按国服日期+约168天推算。"},
+    note: {en: "Monster Hunter collab #1 rerun · Nov 30 08:00 – Dec 14 03:59", zh: "《怪物猎人》第一期联动复刻 · 11月30日08:00–12月14日03:59"},
+  },
+  {
+    game: "arknights_en", label: {en: "Kernel Headhunting #66", zh: "中坚寻访 #66"},
+    start: "2026-12-01", end: "2026-12-14", status: "confirmed",
+    featured: [
+      { name: "Angelina", zh: "安洁莉娜", img: "arknights/angelina" },
+      { name: "Broca", zh: "布洛卡", img: "arknights/broca" },
+      { name: "Flint", zh: "燧石", img: "arknights/flint" },
+      { name: "Mizuki", zh: "水月", img: "arknights/mizuki" },
+      { name: "Platinum", zh: "白金", img: "arknights/platinum" },
+    ],
+    note: {en: "Kernel pool rotation.", zh: "中坚寻访轮换。"},
+  },
+  {
+    game: "arknights_en", label: {en: "Standard Headhunting #181", zh: "标准寻访 #181"},
+    start: "2026-12-04", end: "2026-12-17", status: "projected",
+    featured: [{ name: "TBA" }],
+    note: {en: "Standard pool rotation (two-week cycle); lineup not announced yet.", zh: "常驻标准寻访轮换（两周一期），阵容待公布。"},
   },
   {
     game: "arknights_en", label: {en: "Joint Operation 22", zh: "联合行动 22"},
@@ -1603,6 +1430,12 @@ window.BANNERS = [
       { name: "Firewhistle", zh: "火哨", img: "arknights/firewhistle" },
     ],
     note: {en: "Projected from CN (2026-06-26, with CC#5). Roster may change on Global.", zh: "按国服推算，阵容可能调整。"},
+  },
+  {
+    game: "arknights_en", label: {en: "Kernel Headhunting #67", zh: "中坚寻访 #67"},
+    start: "2026-12-15", end: "2026-12-28", status: "projected",
+    featured: [{ name: "TBA" }],
+    note: {en: "Kernel pool rotation (two-week cycle); lineup not announced yet.", zh: "中坚寻访轮换（两周一期），阵容待公布。"},
   },
   {
     game: "arknights_en", label: {en: "Special Headhunting: Deterministic Chaos", zh: "限时寻访「Deterministic Chaos」"},
@@ -1674,20 +1507,24 @@ window.BANNERS = [
     note: {en: "2026 Thank-You Celebration Part 2. 6★/5★ pulls only from these operators.", zh: "2026感谢庆典Part 2；6★/5★仅出现以上干员。"},
   },
   {
-    game: "arknights_cn", label: {en: "Limited-time Headhunting (new SideStory)", zh: "限时寻访（SideStory「星星不愿入睡」）"},
-    start: "2026-12-08", end: "2026-12-22", status: "projected",
-    featured: [{ name: "TBA" }],
-    note: {en: "SideStory 星星不愿入睡 (Londinium) opens early December with new operators (Dev Newsletter #71); dates estimated.", zh: "制作组通讯#71：SideStory「星星不愿入睡」12月上旬开启，新干员登场；日期为预估。"},
+    game: "arknights_cn", label: {en: "Limited-time Headhunting (SideStory: 星星不愿入睡)", zh: "限时寻访【惊奇幻想夜】"},
+    start: "2026-12-02", end: "2026-12-15", status: "confirmed",
+    featured: [
+      { name: "Morpheus", zh: "莫菲丝", img: "arknights/morpheus", isNew: true },
+      { name: "Roland", zh: "罗兰", img: "arknights/roland", isNew: true },
+      { name: "Almond", zh: "杏仁", img: "arknights/almond" },
+    ],
+    note: {en: "Dec 2 12:00 – Dec 16 03:59. Morpheus 50% of 6★; Roland / Almond 50% of 5★. With SideStory 星星不愿入睡 (event op Renature/初旬).", zh: "12月02日12:00–12月16日03:59；莫菲丝占6★出率50%，罗兰/杏仁占5★出率50%；配合SideStory「星星不愿入睡」。"},
   },
   {
     game: "arknights_cn", label: {en: "Rerun Headhunting: 600 Meters Over The Facts", zh: "复刻寻访「现实之上六百米」"},
-    start: "2026-12-16", end: "2026-12-30", status: "projected",
+    start: "2026-12-16", end: "2026-12-29", status: "projected",
     featured: [
       { name: "Cairn", img: "arknights/cairn" },
       { name: "Figurino", img: "arknights/figurino" },
       { name: "Nasti", zh: "娜斯提", img: "arknights/nasti" },
     ],
-    note: {en: "Rerun with SideStory 未许之地 in mid-December (Dev Newsletter #71); exact dates TBA.", zh: "制作组通讯#71：12月中旬随SideStory「未许之地」复刻；具体日期待公布。"},
+    note: {en: "Rerun with SideStory 未许之地 in mid-December (Dev Newsletter #71); exact dates TBA (estimated to follow 惊奇幻想夜).", zh: "制作组通讯#71：12月中旬随SideStory「未许之地」复刻；具体日期待公布。"},
   },
   {
     game: "arknights_cn", label: {en: "New Year Special Headhunting", zh: "跨年限时寻访"},
@@ -1697,12 +1534,6 @@ window.BANNERS = [
   },
 
   /* ───────────── Princess Connect! Re:Dive (JP) ───────────── */
-  {
-    game: "pcr_jp", label: {en: "Princess Fes", zh: "公主庆典"},
-    start: "2026-10-23", end: "2026-10-31", status: "confirmed",
-    featured: [{ name: "Aglaea", img: "pcr/aglaea", isNew: true }],
-    note: {en: "Limited; ★3 rate doubled", zh: "期间限定；★3出率2倍"},
-  },
   {
     game: "pcr_jp", label: {en: "Pick-up", zh: "UP卡池"},
     start: "2026-10-31", end: "2026-11-30", status: "confirmed",
@@ -1723,15 +1554,15 @@ window.BANNERS = [
   },
   {
     game: "pcr_jp", label: {en: "Pick-up", zh: "UP卡池"},
-    start: "2026-11-30", end: "2026-12-15", status: "projected",
-    featured: [{ name: "TBA" }],
-    note: {en: "Christmas limited; projected from the yearly cycle (2025: Nov 30 – Dec 15)", zh: "圣诞限定；按往年周期推算"},
+    start: "2026-11-30", end: "2026-12-10", status: "confirmed",
+    featured: [{ name: "Kururu (Christmas)", img: "pcr/kururu-christmas", isNew: true }],
+    note: {en: "Christmas limited · Nov 30 12:00 – Dec 10 11:59 (game data)", zh: "圣诞限定 · 11月30日12:00–12月10日11:59（游戏数据）"},
   },
   {
     game: "pcr_jp", label: {en: "Pick-up", zh: "UP卡池"},
-    start: "2026-12-15", end: "2026-12-21", status: "projected",
+    start: "2026-12-10", end: "2026-12-21", status: "projected",
     featured: [{ name: "TBA" }],
-    note: {en: "Second Christmas limited; projected from the yearly cycle", zh: "第二位圣诞限定；按往年周期推算"},
+    note: {en: "Second Christmas limited; projected (follows the Dec 10 banner end)", zh: "第二位圣诞限定；按往年周期推算"},
   },
   {
     game: "pcr_jp", label: {en: "Princess Fes", zh: "公主庆典"},
@@ -1747,12 +1578,6 @@ window.BANNERS = [
   },
 
   /* ───────────── Princess Connect! Re:Dive (CN) ───────────── */
-  {
-    game: "pcr_cn", label: {en: "Princess Fes", zh: "公主庆典"},
-    start: "2026-10-30", end: "2026-11-02", status: "projected",
-    featured: [{ name: "Arachne", zh: "阿拉克涅", img: "pcr/arachne", isNew: true }],
-    note: {en: "Limited; end date estimated from JP (3-day Fes)", zh: "期间限定，结束日期按日服推算"},
-  },
   {
     game: "pcr_cn", label: {en: "Pick-up", zh: "精选扭蛋"},
     start: "2026-11-02", end: "2026-11-12", status: "projected",
@@ -1799,22 +1624,6 @@ window.BANNERS = [
   /* ───────────── Project Sekai (JP) ───────────── */
   {
     game: "pjsk_jp", label: {en: "Birthday", zh: "生日招募"},
-    start: "2026-10-23", end: "2026-10-29", status: "confirmed",
-    featured: [{ name: "Honami Mochizuki", zh: "望月穗波", img: "pjsk/1488", isNew: true }],
-    note: {en: "Honami Mochizuki Happy Birthday 2026", zh: "望月穗波 生日 2026"},
-  },
-  {
-    game: "pjsk_jp", label: {en: "Event Pick-Up", zh: "活动招募"},
-    start: "2026-10-31", end: "2026-11-11", status: "confirmed",
-    featured: [
-      { name: "Kanade Yoisaki", zh: "宵崎奏", img: "pjsk/1489", isNew: true },
-      { name: "Mafuyu Asahina", zh: "朝比奈真冬", img: "pjsk/1490", isNew: true },
-      { name: "Luka Megurine", zh: "巡音流歌", img: "pjsk/1491", isNew: true },
-    ],
-    note: {en: "Lit in the Dark", zh: "Lit in the Dark"},
-  },
-  {
-    game: "pjsk_jp", label: {en: "Birthday", zh: "生日招募"},
     start: "2026-11-01", end: "2026-11-07", status: "confirmed",
     featured: [{ name: "MEIKO", zh: "MEIKO", img: "pjsk/1494", isNew: true }],
     note: {en: "MEIKO Happy Anniversary 2026", zh: "MEIKO 周年纪念 2026"},
@@ -1856,10 +1665,42 @@ window.BANNERS = [
     note: {en: "果てなき護るための戦い (limited cards)", zh: "果てなき護るための戦い（期间限定卡）"},
   },
   {
+    game: "pjsk_jp", label: {en: "Memories", zh: "Memories 招募"},
+    start: "2026-11-20", end: "2026-11-25", status: "confirmed",
+    featured: [
+      { name: "Tsukasa Tenma", zh: "天马司", img: "pjsk/1410" },
+      { name: "Emu Otori", zh: "凤笑梦", img: "pjsk/1339" },
+      { name: "Nene Kusanagi", zh: "草薙宁宁", img: "pjsk/1470" },
+      { name: "Rui Kamishiro", zh: "神代类", img: "pjsk/1363" },
+    ],
+    note: {en: "ワンダーランズ×ショウタイム Memories", zh: "ワンダーランズ×ショウタイム Memories"},
+  },
+  {
+    game: "pjsk_jp", label: {en: "Memories", zh: "Memories 招募"},
+    start: "2026-11-25", end: "2026-12-01", status: "confirmed",
+    featured: [
+      { name: "Ichika Hoshino", zh: "星乃一歌", img: "pjsk/1434" },
+      { name: "Saki Tenma", zh: "天马咲希", img: "pjsk/1289" },
+      { name: "Honami Mochizuki", zh: "望月穗波", img: "pjsk/1483" },
+      { name: "Shiho Hinomori", zh: "日野森志步", img: "pjsk/1333" },
+    ],
+    note: {en: "Leo/need Memories", zh: "Leo/need Memories"},
+  },
+  {
+    game: "pjsk_jp", label: {en: "Limited", zh: "限定招募"},
+    start: "2026-11-30", end: "2026-12-11", status: "confirmed",
+    featured: [
+      { name: "Toya Aoyagi", zh: "青柳冬弥", isNew: true },
+      { name: "An Shiraishi", zh: "白石杏", isNew: true },
+      { name: "Akito Shinonome", zh: "东云彰人", isNew: true },
+    ],
+    note: {en: "Back to Back (limited cards)", zh: "Back to Back（期间限定卡）"},
+  },
+  {
     game: "pjsk_jp", label: {en: "Birthday", zh: "生日招募"},
-    start: "2026-12-02", end: "2026-12-08", status: "projected",
+    start: "2026-12-02", end: "2026-12-08", status: "confirmed",
     featured: [{ name: "Shizuku Hinomori", zh: "日野森雫", isNew: true }],
-    note: {en: "Annual gacha; dates from last year's schedule", zh: "年度卡池，日期按往年推算"},
+    note: {en: "Shizuku Hinomori Happy Birthday 2026", zh: "日野森雫 生日 2026"},
   },
   {
     game: "pjsk_jp", label: {en: "Birthday", zh: "生日招募"},
@@ -1885,44 +1726,20 @@ window.BANNERS = [
     featured: [{ name: "Shiho Hinomori", zh: "日野森志步", isNew: true }],
     note: {en: "Annual gacha; dates from last year's schedule", zh: "年度卡池，日期按往年推算"},
   },
+  {
+    game: "pjsk_jp", label: {en: "Birthday", zh: "生日招募"},
+    start: "2027-01-23", end: "2027-01-29", status: "projected",
+    featured: [{ name: "Mafuyu Asahina", zh: "朝比奈真冬", isNew: true }],
+    note: {en: "Annual gacha; dates from last year's schedule", zh: "年度卡池，日期按往年推算"},
+  },
+  {
+    game: "pjsk_jp", label: {en: "Birthday", zh: "生日招募"},
+    start: "2027-01-26", end: "2027-02-01", status: "projected",
+    featured: [{ name: "Luka Megurine", zh: "巡音流歌", isNew: true }],
+    note: {en: "Annual gacha; dates from last year's schedule", zh: "年度卡池，日期按往年推算"},
+  },
 
   /* ───────────── Project Sekai (EN) ───────────── */
-  {
-    game: "pjsk_en", label: {en: "Limited Rerun", zh: "限定复刻招募"},
-    start: "2026-10-16", end: "2026-10-25", status: "confirmed",
-    featured: [
-      { name: "Kanade Yoisaki", zh: "宵崎奏", img: "pjsk/878" },
-      { name: "Ichika Hoshino", zh: "星乃一歌", img: "pjsk/879" },
-      { name: "Mafuyu Asahina", zh: "朝比奈真冬", img: "pjsk/880" },
-    ],
-    note: {en: "What Awaits After the Battle (limited cards)", zh: "What Awaits After the Battle（期间限定卡）"},
-  },
-  {
-    game: "pjsk_en", label: {en: "Event Pick-Up", zh: "活动招募"},
-    start: "2026-10-21", end: "2026-10-31", status: "confirmed",
-    featured: [
-      { name: "Shizuku Hinomori", zh: "日野森雫", img: "pjsk/1266", isNew: true },
-      { name: "Airi Momoi", zh: "桃井爱莉", img: "pjsk/1267", isNew: true },
-      { name: "MEIKO", zh: "MEIKO", img: "pjsk/1268", isNew: true },
-    ],
-    note: {en: "Flowers Reflected in Eyes", zh: "Flowers Reflected in Eyes"},
-  },
-  {
-    game: "pjsk_en", label: {en: "Birthday", zh: "生日招募"},
-    start: "2026-10-23", end: "2026-10-29", status: "confirmed",
-    featured: [{ name: "Honami Mochizuki", zh: "望月穗波", img: "pjsk/1271", isNew: true }],
-    note: {en: "Honami Mochizuki Happy Birthday 2026", zh: "望月穗波 生日 2026"},
-  },
-  {
-    game: "pjsk_en", label: {en: "Limited", zh: "限定招募"},
-    start: "2026-10-31", end: "2026-11-10", status: "confirmed",
-    featured: [
-      { name: "Ena Shinonome", zh: "东云绘名", img: "pjsk/1272", isNew: true },
-      { name: "Kanade Yoisaki", zh: "宵崎奏", img: "pjsk/1273", isNew: true },
-      { name: "KAITO", zh: "KAITO", img: "pjsk/1274", isNew: true },
-    ],
-    note: {en: "Hues of the Self (limited cards)", zh: "Hues of the Self（期间限定卡）"},
-  },
   {
     game: "pjsk_en", label: {en: "Birthday", zh: "生日招募"},
     start: "2026-11-01", end: "2026-11-07", status: "confirmed",
@@ -2016,6 +1833,26 @@ window.BANNERS = [
     note: {en: "5th Anniversary Bloom Festival — Dream Pick-Up (rerun of earlier fes cards)", zh: "5周年 Bloom Festival 梦想甄选（往期 fes 卡复刻）"},
   },
   {
+    game: "pjsk_en", label: {en: "Event Pick-Up", zh: "活动招募"},
+    start: "2026-12-10", end: "2026-12-21", status: "projected",
+    featured: [
+      { name: "Mafuyu Asahina", zh: "朝比奈真冬", img: "pjsk/1295", isNew: true },
+      { name: "Kohane Azusawa", zh: "小豆泽心羽", img: "pjsk/1296", isNew: true },
+      { name: "Luka Megurine", zh: "巡音流歌", img: "pjsk/1297", isNew: true },
+    ],
+    note: {en: "Human×Tech; follows the JP schedule from a year earlier", zh: "Human×Tech，按日服一年前的排期推算"},
+  },
+  {
+    game: "pjsk_en", label: {en: "Event Pick-Up", zh: "活动招募"},
+    start: "2026-12-21", end: "2026-12-31", status: "projected",
+    featured: [
+      { name: "Haruka Kiritani", zh: "桐谷遥", img: "pjsk/1300", isNew: true },
+      { name: "Airi Momoi", zh: "桃井爱莉", img: "pjsk/1301", isNew: true },
+      { name: "Len Kagamine", zh: "镜音连", img: "pjsk/1302", isNew: true },
+    ],
+    note: {en: "The Light We Found; follows the JP schedule from a year earlier", zh: "The Light We Found，按日服一年前的排期推算"},
+  },
+  {
     game: "pjsk_en", label: {en: "Birthday", zh: "生日招募"},
     start: "2026-12-23", end: "2026-12-29", status: "projected",
     featured: [{ name: "Rin Kagamine", zh: "镜音铃", img: "pjsk/1305", isNew: true }],
@@ -2028,33 +1865,77 @@ window.BANNERS = [
     note: {en: "Follows the JP schedule from a year earlier", zh: "按日服一年前的排期推算"},
   },
   {
+    game: "pjsk_en", label: {en: "Bloom Festival", zh: "Bloom Festival 招募"},
+    start: "2026-12-31", end: "2027-01-04", status: "projected",
+    featured: [
+      { name: "Shiho Hinomori", zh: "日野森志步", img: "pjsk/1307", isNew: true },
+      { name: "Emu Otori", zh: "凤笑梦", img: "pjsk/1308", isNew: true },
+      { name: "Minori Hanasato", zh: "花里实乃理", img: "pjsk/1309", isNew: true },
+      { name: "Toya Aoyagi", zh: "青柳冬弥", img: "pjsk/1310", isNew: true },
+      { name: "Rin Kagamine", zh: "镜音铃", img: "pjsk/1311", isNew: true },
+    ],
+    note: {en: "New Year Bloom Festival; follows the JP schedule from a year earlier (JP lineup)", zh: "新春 Bloom Festival，按日服一年前的排期推算（日服阵容）"},
+  },
+  {
     game: "pjsk_en", label: {en: "Birthday", zh: "生日招募"},
     start: "2027-01-04", end: "2027-01-10", status: "projected",
     featured: [{ name: "Shiho Hinomori", zh: "日野森志步", img: "pjsk/1314", isNew: true }],
     note: {en: "Follows the JP schedule from a year earlier", zh: "按日服一年前的排期推算"},
   },
+  {
+    game: "pjsk_en", label: {en: "Limited", zh: "限定招募"},
+    start: "2027-01-04", end: "2027-01-11", status: "projected",
+    featured: [
+      { name: "Minori Hanasato", zh: "花里实乃理", img: "pjsk/1309" },
+      { name: "Toya Aoyagi", zh: "青柳冬弥", img: "pjsk/1310" },
+      { name: "Rin Kagamine", zh: "镜音铃", img: "pjsk/1311" },
+    ],
+    note: {en: "まほろば流離う鬼 (limited cards); follows the JP schedule from a year earlier", zh: "まほろば流離う鬼（期间限定卡），按日服一年前的排期推算"},
+  },
+  {
+    game: "pjsk_en", label: {en: "Event Pick-Up", zh: "活动招募"},
+    start: "2027-01-11", end: "2027-01-21", status: "projected",
+    featured: [
+      { name: "Kanade Yoisaki", zh: "宵崎奏", img: "pjsk/1315", isNew: true },
+      { name: "Ena Shinonome", zh: "东云绘名", img: "pjsk/1316", isNew: true },
+      { name: "MEIKO", zh: "MEIKO", img: "pjsk/1317", isNew: true },
+    ],
+    note: {en: "¿幸福なバレリーナ?; follows the JP schedule from a year earlier", zh: "¿幸福なバレリーナ?，按日服一年前的排期推算"},
+  },
+  {
+    game: "pjsk_en", label: {en: "Event Pick-Up", zh: "活动招募"},
+    start: "2027-01-21", end: "2027-01-31", status: "projected",
+    featured: [
+      { name: "Toya Aoyagi", zh: "青柳冬弥", img: "pjsk/1320", isNew: true },
+      { name: "An Shiraishi", zh: "白石杏", img: "pjsk/1321", isNew: true },
+      { name: "KAITO", zh: "KAITO", img: "pjsk/1322", isNew: true },
+    ],
+    note: {en: "Gathering place; follows the JP schedule from a year earlier", zh: "Gathering place，按日服一年前的排期推算"},
+  },
+  {
+    game: "pjsk_en", label: {en: "Birthday", zh: "生日招募"},
+    start: "2027-01-23", end: "2027-01-29", status: "projected",
+    featured: [{ name: "Mafuyu Asahina", zh: "朝比奈真冬", img: "pjsk/1325", isNew: true }],
+    note: {en: "Follows the JP schedule from a year earlier", zh: "按日服一年前的排期推算"},
+  },
+  {
+    game: "pjsk_en", label: {en: "Birthday", zh: "生日招募"},
+    start: "2027-01-26", end: "2027-02-01", status: "projected",
+    featured: [{ name: "Luka Megurine", zh: "巡音流歌", img: "pjsk/1326", isNew: true }],
+    note: {en: "Follows the JP schedule from a year earlier", zh: "按日服一年前的排期推算"},
+  },
+  {
+    game: "pjsk_en", label: {en: "Limited", zh: "限定招募"},
+    start: "2027-01-31", end: "2027-02-10", status: "projected",
+    featured: [
+      { name: "Tsukasa Tenma", zh: "天马司", img: "pjsk/1327", isNew: true },
+      { name: "Akito Shinonome", zh: "东云彰人", img: "pjsk/1328", isNew: true },
+      { name: "Mizuki Akiyama", zh: "晓山瑞希", img: "pjsk/1329", isNew: true },
+    ],
+    note: {en: "A sweet afternoon (limited cards); follows the JP schedule from a year earlier", zh: "A sweet afternoon（期间限定卡），按日服一年前的排期推算"},
+  },
 
   /* ───────────── Reverse: 1999 (Global) ───────────── */
-  {
-    game: "r1999", label: {en: "Version 3.8", zh: "3.8版本"},
-    start: "2026-10-15", end: "2026-11-04", status: "confirmed",
-    featured: [
-      { name: "Cornerstone", zh: "奠基石", img: "r1999/cornerstone", isNew: true },
-      { name: "Diggers", zh: "挖掘艺术", img: "r1999/diggers" },
-      { name: "Desert Flannel", zh: "沙丝绒", img: "r1999/desert-flannel" },
-    ],
-    note: {en: "The Future's Foundation", zh: "奠基石 限时征集"},
-  },
-  {
-    game: "r1999", label: {en: "Rerun", zh: "复刻征集"},
-    start: "2026-10-20", end: "2026-11-02", status: "confirmed",
-    featured: [
-      { name: "Aleph", zh: "阿莱夫", img: "r1999/aleph" },
-      { name: "Kanjira", zh: "坎吉拉", img: "r1999/kanjira" },
-      { name: "Loggerhead", zh: "空脑袋", img: "r1999/loggerhead" },
-    ],
-    note: {en: "The Shattered Product", zh: "阿莱夫 复刻征集"},
-  },
   {
     game: "r1999", label: {en: "Rerun", zh: "复刻征集"},
     start: "2026-11-03", end: "2026-11-16", status: "confirmed",
@@ -2110,7 +1991,7 @@ window.BANNERS = [
   },
   {
     game: "r1999", label: {en: "Rerun", zh: "复刻征集"},
-    start: "2026-12-01", end: "2026-12-14", status: "projected",
+    start: "2026-12-01", end: "2026-12-14", status: "confirmed",
     featured: [
       { name: "Enigma", zh: "哑谜", img: "r1999/enigma" },
       { name: "Brimley", zh: "宽檐帽", img: "r1999/brimley" },
@@ -2160,29 +2041,6 @@ window.BANNERS = [
   /* ───────────── hololive Dreams ───────────── */
   {
     game: "holodori", label: {en: "Limited", zh: "限定卡池"},
-    start: "2026-10-19", end: "2026-10-28", status: "confirmed",
-    featured: [
-      { name: "Kaela Kovalskia", img: "holodori/kaela-kovalskia", isNew: true },
-      { name: "Koseki Bijou", img: "holodori/koseki-bijou", isNew: true },
-      { name: "Tokoyami Towa", zh: "常暗永远", img: "holodori/tokoyami-towa", isNew: true },
-      { name: "Shishiro Botan", zh: "狮白牡丹", img: "holodori/shishiro-botan", isNew: true },
-    ],
-    note: {en: "Blissful Seaside Days (swimsuits, part 8)", zh: "至福のシーサイドデイズ（泳装第8弹）"},
-  },
-  {
-    game: "holodori", label: {en: "Limited", zh: "限定卡池"},
-    start: "2026-10-29", end: "2026-11-04", status: "confirmed",
-    featured: [
-      { name: "Natsuiro Matsuri", zh: "夏色祭", img: "holodori/natsuiro-matsuri", isNew: true },
-      { name: "Vestia Zeta", img: "holodori/vestia-zeta", isNew: true },
-      { name: "Nerissa Ravencroft", img: "holodori/nerissa-ravencroft", isNew: true },
-      { name: "Juufuutei Raden", img: "holodori/juufuutei-raden", isNew: true },
-      { name: "Todoroki Hajime", img: "holodori/todoroki-hajime", isNew: true },
-    ],
-    note: {en: "Cosplay Night (Halloween outfits)", zh: "変幻自在☆Cosplay Night（万圣节服装）"},
-  },
-  {
-    game: "holodori", label: {en: "Limited", zh: "限定卡池"},
     start: "2026-11-06", end: "2026-11-13", status: "confirmed",
     featured: [
       { name: "Ayunda Risu", img: "holodori/ayunda-risu", isNew: true },
@@ -2205,22 +2063,37 @@ window.BANNERS = [
   },
   {
     game: "holodori", label: {en: "Limited", zh: "限定卡池"},
-    start: "2026-11-26", end: "2026-12-05", status: "projected",
+    start: "2026-11-26", end: "2026-12-05", status: "confirmed",
+    featured: [
+      { name: "Shiori Novella", img: "holodori/shiori-novella", isNew: true },
+      { name: "Ninomae Ina'nis", img: "holodori/ninomae-inanis", isNew: true },
+      { name: "Himemori Luna", img: "holodori/himemori-luna", isNew: true },
+      { name: "Sakura Miko", img: "holodori/sakura-miko", isNew: true },
+    ],
+    note: {en: "Christmas Moment (Christmas outfits); ends Dec 6 10:59 JST", zh: "心舞うクリスマスモーメント（圣诞服装）；12月6日10:59结束"},
+  },
+  {
+    game: "holodori", label: {en: "Limited", zh: "限定卡池"},
+    start: "2026-12-06", end: "2026-12-15", status: "projected",
     featured: [{ name: "TBA" }],
-    note: {en: "Next limited banner expected when the autumn banner ends (Nov 26 11:00)", zh: "预计秋装卡池结束后（11月26日11:00）开启下一期"},
+    note: {en: "Next limited banner expected when the Christmas banner ends Dec 6 11:00", zh: "预计圣诞卡池12月6日11:00结束后开启下一期"},
+  },
+  {
+    game: "holodori", label: {en: "New Year", zh: "新年卡池"},
+    start: "2027-01-01", end: "2027-01-10", status: "projected",
+    featured: [{ name: "TBA" }],
+    note: {en: "New Year banner expected (not announced yet)", zh: "预计推出新年卡池（尚未公布）"},
   },
 
   /* ───────────── Azur Lane (EN) ───────────── */
   {
     game: "azurlane_en", label: {en: "Event construction", zh: "限时建造"},
-    start: "2026-10-22", end: "2026-11-04", status: "confirmed",
+    start: "2026-11-24", end: "2026-12-09", status: "confirmed",
     featured: [
-      { name: "Merkuriy", zh: "水星号", img: "azurlane/merkuriy", isNew: true },
-      { name: "Selimiye", zh: "塞利米耶号", img: "azurlane/selimiye", isNew: true },
-      { name: "Ormrinn Langi", zh: "长蛇号", img: "azurlane/ormrinn-langi", isNew: true },
-      { name: "Járnbarðinn", zh: "铁角号", img: "azurlane/jarnbardinn", isNew: true },
+      { name: "Molotov", zh: "莫洛托夫", img: "azurlane/molotov", isNew: true },
+      { name: "Sinop", zh: "锡诺普", img: "azurlane/sinop", isNew: true },
     ],
-    note: {en: "Tempesta and the Corridor of Fog", zh: "飓风与雾霭回廊"},
+    note: {en: "The Transfer Student of Veritas Academy (Imperatritsa Mariya is a point reward)", zh: "维里塔斯学院的转学生（玛丽亚女皇号为活动积分奖励）"},
   },
   {
     game: "azurlane_en", label: {en: "Event construction", zh: "限时建造"},
@@ -2232,14 +2105,12 @@ window.BANNERS = [
   /* ───────────── Azur Lane (CN) ───────────── */
   {
     game: "azurlane_cn", label: {en: "Event construction", zh: "限时建造"},
-    start: "2026-10-22", end: "2026-11-04", status: "confirmed",
+    start: "2026-11-24", end: "2026-12-09", status: "confirmed",
     featured: [
-      { name: "Merkuriy", zh: "水星号", img: "azurlane/merkuriy", isNew: true },
-      { name: "Selimiye", zh: "塞利米耶号", img: "azurlane/selimiye", isNew: true },
-      { name: "Ormrinn Langi", zh: "长蛇号", img: "azurlane/ormrinn-langi", isNew: true },
-      { name: "Járnbarðinn", zh: "铁角号", img: "azurlane/jarnbardinn", isNew: true },
+      { name: "Molotov", zh: "莫洛托夫", img: "azurlane/molotov", isNew: true },
+      { name: "Sinop", zh: "锡诺普", img: "azurlane/sinop", isNew: true },
     ],
-    note: {en: "Tempesta and the Corridor of Fog", zh: "飓风与雾霭回廊"},
+    note: {en: "The Transfer Student of Veritas Academy (Imperatritsa Mariya is a point reward)", zh: "维里塔斯学院的转学生（玛丽亚女皇号为活动积分奖励）"},
   },
   {
     game: "azurlane_cn", label: {en: "Event construction", zh: "限时建造"},
@@ -2250,20 +2121,12 @@ window.BANNERS = [
 
   /* ───────────── BanG Dream! Our Notes ───────────── */
   {
-    game: "ournotes", label: {en: "Halloween limited", zh: "万圣节限定"},
-    start: "2026-10-28", end: "2026-11-07", status: "confirmed",
-    featured: [
-      { name: "Taki Shiina", zh: "椎名立希", isNew: true },
-      { name: "Uika Misumi", zh: "三角初华", isNew: true },
-    ],
-  },
-  {
-    game: "ournotes", label: {en: "Mugendai MewType anniversary", zh: "梦限大MewType 周年"},
-    start: "2026-11-18", end: "2026-11-20", status: "projected",
+    game: "ournotes", label: {en: "Event gacha", zh: "活动卡池"},
+    start: "2026-11-29", end: "2026-12-08", status: "projected",
     featured: [{ name: "TBA" }],
-    note: {en: "Anniversary campaign; gacha lineup not announced yet", zh: "周年活动，卡池阵容尚未公布"},
+    note: {en: "Challenge LIVE event \"Light, Through My Fingers\" (new Members) went live Nov 29 per @bangdreamon_EN; pick-up lineup and end date not officially confirmed", zh: "挑战LIVE活动「Light, Through My Fingers」11月29日开启（新成员登场，据 @bangdreamon_EN），卡池阵容与结束日期未获官方确认"},
   },
 
 ];
 
-window.LAST_UPDATED = "2026-11-20";
+window.LAST_UPDATED = "2026-11-30";
